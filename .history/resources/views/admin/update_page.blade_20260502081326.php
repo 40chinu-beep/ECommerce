@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    @include('admin.css')
+  </head>
+  <body>
+    <!-- header-->
+      @include('admin.header')
+    <!-- header end-->
+
+    <!-- Sidebar Navigation -->
+      @include('admin.sidebar')
+    <!-- Sidebar Navigation end-->
+
+      <div class="page-content">
+        <div class="page-header">
+          <div class="container-fluid">
+             <h2>Update Product</h2>
+
+             <div>
+
+                <form action="">
+
+                    <div>
+                        <label for="">Title</label>
+                        <input type="text" name="title" value="{{ $data->title }}">
+                    </div>
+
+                    <div>
+                        <label for="">Descrition</label>
+                        <textarea name="description" id="">{{ $data->description }}</textarea>
+                    </div>
+
+                    
+
+                </form>
+             </div>
+          </div>
+      </div>
+    </div>
+    <!-- JavaScript files-->
+    @include('amdmin.js')
+  </body>
+</html>

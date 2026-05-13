@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    @include('admin.css')
+  </head>
+  <body>
+    <!-- header-->
+      @include('admin.header')
+    <!-- header end-->
+
+    <!-- Sidebar Navigation -->
+      @include('admin.sidebar')
+    <!-- Sidebar Navigation end-->
+
+      <div class="page-content">
+        <div class="page-header">
+          <div class="container-fluid">
+
+                <table>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                    </tr>
+
+                    
+                </table>
+
+          </div>
+      </div>
+    </div>
+    <!-- JavaScript files-->
+    @include('admin.js')
+  </body>
+</html>

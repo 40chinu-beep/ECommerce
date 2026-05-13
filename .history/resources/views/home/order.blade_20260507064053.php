@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    @include('home.css')
+
+    <style>
+
+        .div_center
+        {
+            display: 
+        }
+    </style>
+</head>
+
+<body>
+  <div class="hero_area">
+    <!-- header section strats -->
+     @include('home.header')
+    <!-- end header section -->
+
+@if(session()->has('message'))
+    <div class="alert alert-success text-center">
+        {{ session()->get('message') }}
+    </div>
+@endif
+
+
+  <div>
+     <table>
+        <tr>
+            <th>Product Name</th>
+            <th>Price</th>
+            <th>Delivery Status</th>
+            <th>Image</th>
+            <th></th>
+        </tr>
+
+        @foreach ($collection as $item)
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+        @endforeach
+
+     </table>
+  </div>
+
+
+
+  <!-- info section -->
+
+   @include('home.footer')
+
+</body>
+
+</html>

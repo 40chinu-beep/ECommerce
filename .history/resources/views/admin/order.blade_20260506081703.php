@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    @include('admin.css')
+
+    <style>
+
+        table
+        {
+            border: 2px solid skyblue;
+            text-align: center;
+        }
+
+        th
+        {
+            background-color: skyblue;
+            padding: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .table_center
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- header-->
+      @include('admin.header')
+    <!-- header end-->
+
+    <!-- Sidebar Navigation -->
+      @include('admin.sidebar')
+    <!-- Sidebar Navigation end-->
+
+      <div class="page-content">
+        <div class="page-header">
+          <div class="container-fluid">
+
+            <div class="table_center">
+
+                <table>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                        <th>Product Title</th>
+                        <th>Price</th>
+                        <th>Image</th>
+                    </tr>
+
+                    @foreach ($data as $data)
+
+                    <tr>
+                        <td>{{$data->na}}</td>
+                        <td>{{$data->}}</td>
+                        <td>{{$data->}}</td>
+                        <td>{{$data->}}</td>
+                        <td>{{$data->}}</td>
+                        <td>{{$data->}}</td>
+                    </tr>
+
+                    @endforeach
+
+                </table>
+
+            </div>
+
+          </div>
+      </div>
+    </div>
+    <!-- JavaScript files-->
+    @include('admin.js')
+  </body>
+</html>
